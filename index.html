@@ -6178,7 +6178,7 @@ const ContinuousMDEngine = {
             state: {
 
 
-                protocol: { pop: 'Adults and adolescents with severe, uncontrolled asthma on medium-to-high-dose ICS plus LABA', int: 'Add-on biologics (omalizumab, mepolizumab, benralizumab, reslizumab, biologics, tezepelumab)', comp: 'Placebo plus standard background therapy', out: 'Annualized rate of clinically significant / severe asthma exacerbations (rate ratio)', subgroup: 'By biologic target (anti-IgE, anti-IL5/5R, anti-IL4R, anti-TSLP)', query: '', rctOnly: true, post2015: true },
+                protocol: { pop: 'Adults and adolescents with severe, uncontrolled asthma on medium-to-high-dose ICS plus LABA', int: 'Add-on biologics (omalizumab, mepolizumab, benralizumab, reslizumab, dupilumab, tezepelumab)', comp: 'Placebo plus standard background therapy', out: 'Annualized rate of clinically significant / severe asthma exacerbations (rate ratio)', subgroup: 'By biologic target (anti-IgE, anti-IL5/5R, anti-IL4R, anti-TSLP)', query: '', rctOnly: true, post2015: true },
 
 
                 trials: [], activeTab: 'protocol', results: null, showExcluded: false, screenFilter: 'all',
@@ -7207,10 +7207,8 @@ const ContinuousMDEngine = {
             // Individual registered endpoints are available via the outcome selector (allOutcomes arrays).
 
 
-            // publishedHR stores the published effect estimate — for FINEARTS this is a rate ratio (RR),
-
-
-            // not a hazard ratio; see estimandType:'RR'. HR-only analyses filter on estimandType.
+            // publishedHR stores the published effect estimate — for these asthma trials it is an
+            // annualized exacerbation rate ratio (RR), not a hazard ratio; see estimandType:'RR'.
 
 
             realData: {
@@ -7335,11 +7333,11 @@ const ContinuousMDEngine = {
                 'NCT02414854': {
 
 
-                    name: 'QUEST', pmid: '29782217', phase: 'III', year: 2018, tE: null, tN: 631, cE: null, cN: 317, group: 'Biologics 200 mg Q2W (anti-IL4R) vs placebo', publishedHR: 0.523, hrLCI: 0.413, hrUCI: 0.662, pubHR: 0.523, pubHR_LCI: 0.413, pubHR_UCI: 0.662,
+                    name: 'QUEST', pmid: '29782217', phase: 'III', year: 2018, tE: null, tN: 631, cE: null, cN: 317, group: 'Dupilumab 200 mg Q2W (anti-IL4R) vs placebo', publishedHR: 0.523, hrLCI: 0.413, hrUCI: 0.662, pubHR: 0.523, pubHR_LCI: 0.413, pubHR_UCI: 0.662,
 
 
                     allOutcomes: [
-                        { shortLabel: 'EXAC', title: 'Annualized severe exacerbation rate (biologics 200 mg)', type: 'PRIMARY', matchScore: 95, effect: 0.523, lci: 0.413, uci: 0.662, pubHR: 0.523, pubHR_LCI: 0.413, pubHR_UCI: 0.662, estimandType: 'HR' }
+                        { shortLabel: 'EXAC', title: 'Annualized severe exacerbation rate (dupilumab 200 mg)', type: 'PRIMARY', matchScore: 95, effect: 0.523, lci: 0.413, uci: 0.662, pubHR: 0.523, pubHR_LCI: 0.413, pubHR_UCI: 0.662, estimandType: 'HR' }
                     ],
 
 
